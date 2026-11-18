@@ -12,8 +12,6 @@ The editor opens on its start screen. You pick a fork there, then a map.
 
 A card shows a download's progress while it runs. **Cancel** stops it and deletes the partial download.
 
-![A download and an engine build in progress](images/start-download.png)
-
 ## Your forks
 
 Every fork you add gets a card under **Your forks**, and the maps you open or save show up under **Recent maps**.
