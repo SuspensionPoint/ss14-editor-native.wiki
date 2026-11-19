@@ -35,9 +35,21 @@ xattr -dr com.apple.quarantine .
 
 The first open of a fork packs its prototypes (seconds), bakes its textures (about a minute) and, when its code differs from the editor's own engine side, builds an engine side (a few minutes). All of it is cached. Later opens are quick, unless the fork's prototypes, textures or code changed since, or you deleted the cache.
 
-## Decals don't show
+## After updating, every fork is slow to open once
 
-On Funky Station, and on current Space Wizards master, decals don't show yet. This is a known limit. If decals are missing on another fork, report it.
+Version 0.2.1 changed how baked textures are stored. The first time you open each fork after updating to 0.2.1 or later, the editor bakes its textures again and rebuilds its engine side. That takes a few minutes, once per fork. Later opens are quick again.
+
+## Maps open a little slower since 0.3.0
+
+To draw each entity in its saved state, the editor reads the saved data of every entity as a map opens. On a big station that adds about half a second to a second.
+
+## Decals can't be edited
+
+On Funky Station, and on current Space Wizards master, decals show but can't be placed, moved or deleted yet. The editor says "This fork keeps its decals on chunk entities of the grid, which the editor cannot edit yet." Saving keeps them as they were. If decals are missing or can't be edited on another fork, report it.
+
+## Something shows an error picture
+
+The game's error picture on an entity usually means its sprite is broken in the fork, with a missing file or state. An unknown tile shows the game's no-tile picture. The editor draws these the way the game would, so fix the sprite or the tile in the fork.
 
 ## Logs and caches
 

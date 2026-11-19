@@ -6,6 +6,10 @@ Map > Validate map... checks the open map for common mistakes and lists what it 
 
 A red dot marks an error, an orange triangle a warning and a hollow blue dot a notice.
 
+Some findings have a button of their own. Where a group has more than one finding with **Remove extras** or **Lay plating**, the group's heading gets a button that fixes them all: **Remove all extras** or **Lay plating under all**. Either way it's one undo step.
+
+To see the wall checks on the map while you work, tick **Problems** in the Layers panel. See [the Problems overlay](Layers-and-views#problems-overlay).
+
 ## The rules
 
 ### Floor tiles under walls
@@ -19,6 +23,24 @@ Fix: paint plating under the wall.
 An airlock or firelock stands on space or lattice.
 
 Fix: put a floor tile or plating under it.
+
+### Walls with no floor
+
+A wall, window or door stands on a cell with no tile, or off every grid. In the game it comes loose, can drift, and doesn't seal the room.
+
+Fix: click **Lay plating**. It puts plating under the wall and anchors it, and one undo takes both away. For something off every grid there's no tile to lay, so the button reads **Select** and selects it instead.
+
+### Stacked walls
+
+Two or more walls, windows or doors are anchored on one cell: a wall on a wall, a window in a wall, a door in a window. One cell holds one of these. Firelocks, shutters, blast doors, windoors, directional windows and diagonal walls aren't counted. The first three go over a door or window on purpose, and the rest fill only part of a cell. A window on a grille is fine too.
+
+Fix: click **Remove extras**. It keeps the first one and deletes the rest.
+
+### Duplicates
+
+The same thing is anchored twice or more on one cell, turned the same way: two cables, two pipes, two lights on one wall. Markers and spawners are left out, since the game stacks them on purpose. So is the same thing turned another way, such as a light on each wall of a corner, or two pipes that cross.
+
+Fix: click **Remove extras**. It keeps one and deletes the copies.
 
 ### Dangling device references (error)
 
@@ -83,4 +105,4 @@ Fix: join the open end to the next pipe, or put a disposal unit on the trunk.
 | Uneven air in rooms | Fix grid atmos, unless markers ask for their own mix |
 | Air in walls | Fix grid atmos |
 
-The rest need an edit by hand. [Air and atmos](Air-and-atmos#fix-grid-atmos) covers Fix grid atmos itself.
+Walls with no floor, Stacked walls and Duplicates have their own buttons, described above. The rest need an edit by hand. [Air and atmos](Air-and-atmos#fix-grid-atmos) covers Fix grid atmos itself.

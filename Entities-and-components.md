@@ -35,6 +35,18 @@ To add a component, type its name in **Add a component...** and click **Add**. T
 
 Transform and MetaData show as plain text. They change when you move, turn or rename the entity.
 
+## How entities look
+
+Entities look the way the map saved them. A valve saved closed looks closed, and a door saved open is drawn open. Locks, stacks, lockers, gas filters and mixers that are on, and cabinets with something inside all show their saved state too. Change a component's field in the Selection panel and the sprite follows. Undo, redo and paste update it the same way.
+
+The editor shows a map the way the game's mapping mode does, before a round starts. So a few things look different from a running round:
+
+- Nothing is powered. Vents, scrubbers and pumps look off.
+- Light fixtures show the tube and its glow. The bulb only goes in when a round starts.
+- A door saved welded shows no weld. The game draws the weld only when someone finishes welding it, so in the game it looks like a plain closed door as well.
+
+Animated sprites hold still unless you turn on View > Animate sprites. See [the View menu](Layers-and-views#the-view-menu).
+
 ## Containers
 
 An entity that holds things lists its containers, each with how many items it holds. **Add...** opens a search: pick a prototype to put a new one inside. **Remove** deletes an item and everything inside it. A full slot can't take more.
