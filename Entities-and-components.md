@@ -2,7 +2,9 @@
 
 ## Selecting
 
-Take E-Select (V) and click an entity. Shift+click adds to the selection, and a drag draws a box. Where entities overlap, the wheel steps through the ones on that cell. Ctrl+F finds an entity by its id, name or uid.
+Take Select (V) and click an entity. V turns Tiles off in the options bar, so a click takes an entity and not a region of cells. Shift+click adds to the selection, and a drag draws a box. The options bar also has an ellipse, a lasso, a polygon and Select same. That one takes every shown entity of the clicked one's prototype, or with Contiguous on only those touching it. Where entities overlap, the wheel steps through the ones on that cell. Ctrl+F finds an entity by its id, name or uid.
+
+To put entities down, choose one in the Entities tab. Unless you hold Erase, Fill or Select, that takes Paint with the Entities target. P does the same and sets the shape to Point. See [Paint](Tools-and-controls#paint).
 
 ## The selection panel
 

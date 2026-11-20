@@ -39,13 +39,11 @@ The first open of a fork packs its prototypes (seconds), bakes its textures (abo
 
 Version 0.2.1 changed how baked textures are stored. The first time you open each fork after updating to 0.2.1 or later, the editor bakes its textures again and rebuilds its engine side. That takes a few minutes, once per fork. Later opens are quick again.
 
+Version 0.4.0 changed the engine side again, for decals on chunk entities and layers by draw depth name. So the first open of each fork after updating to 0.4.0 builds its engine side once more. Textures aren't baked again this time. A fork whose code matches the engine side the editor ships with (Starlight at the editor's pinned commit) skips the build.
+
 ## Maps open a little slower since 0.3.0
 
 To draw each entity in its saved state, the editor reads the saved data of every entity as a map opens. On a big station that adds about half a second to a second.
-
-## Decals can't be edited
-
-On Funky Station, and on current Space Wizards master, decals show but can't be placed, moved or deleted yet. The editor says "This fork keeps its decals on chunk entities of the grid, which the editor cannot edit yet." Saving keeps them as they were. If decals are missing or can't be edited on another fork, report it.
 
 ## Something shows an error picture
 

@@ -31,7 +31,7 @@ It packs the prototypes, bakes the textures and often builds an engine side. See
 Delete `cache/` in the [data folder](First-run-and-forks#where-files-are-kept), or remove forks you no longer use from the start screen and let it delete their files.
 
 **Why can't I select or move the grass edges?**
-The fringes along grass, sand, snow and asteroid sand belong to the tiles. The game draws them from the tile next door, which spills its edge picture onto neighbours of a lower priority. Nothing on the map holds them, so to move or remove one, change the tiles. Grass tufts like `Grassa1` are real decals, and E-Select picks them up like any other decal.
+The fringes along grass, sand, snow and asteroid sand belong to the tiles. The game draws them from the tile next door, which spills its edge picture onto neighbours of a lower priority. Nothing on the map holds them, so to move or remove one, change the tiles. Grass tufts like `Grassa1` are real decals, and Select picks them up like any other decal, as long as Decals is on in its options.
 
 **Why do welded doors and light fixtures look wrong?**
 The editor shows the map as the game's mapping mode does, before a round starts. Light fixtures have no bulb yet and nothing is powered. A door saved welded looks closed, because the game draws the weld only when someone welds it during a round. See [how entities look](Entities-and-components#how-entities-look).

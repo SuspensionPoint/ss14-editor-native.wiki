@@ -6,13 +6,17 @@ The Layers panel sits at the bottom of the side panel. Click its header to fold 
 
 ## Layers
 
-Entities fall into layers by the game's draw depth. Switching a layer off only hides it. It changes nothing in the map.
+Entities fall into layers by the game's draw depth. Forks number their draw depths differently: Starlight draws walls at -2, Space Wizards at -8. So since 0.4.0 the editor goes by the names in the fork's own DrawDepth list, and a wall lands under Structures on any fork.
+
+Switching a layer off only hides it. It changes nothing in the map. Erase leaves alone whatever is on a hidden layer, so hiding one also keeps it safe while you erase around it.
 
 | Switch | Shows |
 |---|---|
-| SubFloor | What lies under the floor, such as pipes and cables. |
-| Floor Obj, Structures, Objects | The other entities, split by draw depth. |
-| Doors | Doors. |
+| SubFloor | What lies under the floor: LowFloors, BelowFloor, every pipe and wire depth, and anything drawn lower. |
+| Floor Obj | FloorTiles, FloorObjects, Puddles and HighFloorObjects. |
+| Structures | Walls and WallTops, and also DeadMobs and SmallMobs. |
+| Objects | Every other draw depth. |
+| Doors | Doors, BlastDoors and Overdoors. |
 | Markers | Spawn points and other markers. |
 | Decals | Decals. |
 | Plumbing | Ducts and plumbing machines, on forks that have plumbing (Starlight). |
